@@ -57,7 +57,7 @@ Activer la modification avec la commande avec
  * créer un répertoire files, destiné à recevoir les fichiers déposés par les utilisateurs
  * copier le fichier default.settings.php en un fichier settings.php
 
-
+* à l'aide du navigateur, se rendre à l'adresse du site et déclencher l'installation, qui consiste à formater la base de données
 
 
 
