@@ -6,7 +6,7 @@ Directement après l'installation, cliquer sur le menu _Modules_ et
 * désactiver toolbar
 
 * cocher 
- * admin, administration menu, Administration menu Toolbar style, 
+ * toute la catégorie _administration_
  * CCK
  * Chaos tools, 
  * date, date API, date popup, date views
