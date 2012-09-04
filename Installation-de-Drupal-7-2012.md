@@ -5,5 +5,7 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
 
 ## Installation en local sous Linux
 
-Se rendre à l'adresse (http://127.0.0.1/) et vérifier que le serveur Apache répond bien : **It works!**
-http://127.0.0.1/phpmyadmin
+* se rendre à l'adresse http://127.0.0.1/ et vérifier que le serveur Apache répond bien : **It works!**
+* se rendre à http://127.0.0.1/phpmyadmin et se connecter à _phpmyadmin_ à l'aide du login _root_ et du mot de passe choisi pendant la configuration de _mysqlserver_.
+* dans l'onglet Privileges, ajouter un nouvel utilisateur. Le mot de passe ne doit pas être sensible :  il sera stocké en clair dans un fichier de configuration. Il doit impérativement être différent de votre mot de passe de connection au réseau ; sa découverte ne doit pas donner d'information sur vos autres mots de passe). On peut éventuellement générer un mot de passe aléatoire.
+
