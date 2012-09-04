@@ -14,6 +14,8 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
 ## Génération de Drupal
 On peut installer Drupal à la main, module par module, mais c'est très fastidieux. On préfère générer un fichier contenant la liste des modules à télécharger.
 
+* installer _Drush_ http://drupal.org/project/drush. _Drush_ est l'acronyme de _Drupal shell_, c'est un utilitaire écrit en PHP qui permet de gérer un site Drupal en ligne de commande, mais également d'installer un Drupal à partir d'un fichier de configuration, contenant la liste des modules, thèmes et librairies à télécharger. L'exécutable drush doit être dans le PATH : au besoin, éditer le fichier .bashrc et ajouter la ligne
+`export PATH=$PATH:<le chemin d'accès au fichier drush`
 * sur le site http://drushmake.me, choisir les modules de Drupal suivants
  * admin
  * administration menu
