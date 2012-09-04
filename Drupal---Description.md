@@ -12,7 +12,7 @@ Drupal est un produit déjà ancien qui continue son développement. Sa communau
 
 ### Inconvénients
 
-*système de template un peu touffu : il faut éditer des fichiers PHP au nom du contenu ou champ à modifier
+* système de template un peu touffu : il faut éditer des fichiers PHP au nom du contenu ou champ à modifier
 * difficulté pour appliquer différents thèmes à différentes parties de l'arborescence
 * philosophie parfois déroutante : le contenu n'est pas a priori stocké dans une arborescence
 * peu de ressources en Français
@@ -28,18 +28,13 @@ Drupal est un produit déjà ancien qui continue son développement. Sa communau
 6. modules : ils ajoutent des comportements au site, selon le principe de l'hameçonnage (hook). Le moteur de Drupal est conçu par être réactif à des fonctions fournies par le module. La plupart du temps, le module est peu visible mais ajoute quelques fonctionnalités subtiles, comme un item dans le menu de configuration, un élément dans un formulaire, un nouveau bloc disponible.
 7. vocabulaire : cet aspect fonde la spécificité de Drupal, qui implémente nativement la possibilité de définir des vocabulaires et d'étiqueter (tagger) les contenus. Cette philosophie de taxonomie est très proche des ontologies du web sémantique (un web de classes, d'instances et de relations plutôt que d'URL).
 
-## Vocabulaire
-
-    contenu
-
-    bloc de navigation dans le livre
-
-    navigation de page
-
-    menu principal (liens primaires, en dur dans le thème)
-
-    menu personnalisé intégré dans un bloc
-    sponsors dans un bloc
+## Légende
+1. contenu
+2. bloc de navigation dans le livre
+3. navigation de page
+4. menu principal (liens primaires, en dur dans le thème)
+5. menu personnalisé intégré dans un bloc
+6. sponsors dans un bloc
 
 ## Philisophie
 Drupal organise les contenus comme un blog et les liste sur la page d'accueil. Mais il permet de multiplier les modes d'accès à l'information, en proposant des structures hiérarchiques thématiques (libres), personnalisées (menus), ou par vocabulaire (taxonomie, tags) dont l'organisation est très proche des ontologies et du web sémantique.
