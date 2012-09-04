@@ -12,6 +12,35 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
 
 
 ## Génération de Drupal
-* sur le site http://drushmake.me, choisir les modules de Drupal.
+* sur le site http://drushmake.me, choisir les modules de Drupal
+* cocher les modules
+ * admin
+ * administration menu
+ * cck
+ * choas tool
+ * calendar
+ * date
+ * devel
+ * tous les items de field
+ * IMCE
+ * internationalization
+ * automatic nodetitles
+ * backup and migrate
+ * Content Construction Kit
+ * computed field
+ * field group
+ * poormanscron
+ * token
+ * zen
+ * taxonomy manager
+ * taxonomy menu
+ * CKeditor
+ * IMCE Wysiwyg bridge
+ * jQuery plugins
+ * jQuery update
+ * Wysiwig
+ * views
+ * views slideshow
+
 
 
