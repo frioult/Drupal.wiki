@@ -29,7 +29,8 @@ Drupal est un produit déjà ancien qui continue son développement. Sa communau
 7. vocabulaire : cet aspect fonde la spécificité de Drupal, qui implémente nativement la possibilité de définir des vocabulaires et d'étiqueter (tagger) les contenus. Cette philosophie de taxonomie est très proche des ontologies du web sémantique (un web de classes, d'instances et de relations plutôt que d'URL).
 
 ## Légende
-![copie d'écran d'un site Drupal](http://vfoad.unicaen.fr/moodle/file.php/385/Drupal/vocabulaire.png)
+![copie d'écran d'un site Drupal](https://rioultf.users.greyc.fr/drupal/sites/default/files/github/vocabulaire.png)
+
 1. contenu
 2. bloc de navigation dans le livre
 3. navigation de page
