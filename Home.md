@@ -1,1 +1,1 @@
-Welcome to the boita-github wiki!
+Bienvenue au wiki boita-github !
