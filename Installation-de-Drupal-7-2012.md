@@ -12,8 +12,9 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
 
 
 ## Génération de Drupal
-* sur le site http://drushmake.me, choisir les modules de Drupal
-* cocher les modules
+On peut installer Drupal à la main, module par module, mais c'est très fastidieux. On préfère générer un fichier contenant la liste des modules à télécharger.
+
+* sur le site http://drushmake.me, choisir les modules de Drupal suivants
  * admin
  * administration menu
  * cck
@@ -41,6 +42,11 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
  * Wysiwig
  * views
  * views slideshow
+* ajouter le theme responsive
+* ajoute les librairies jQuery
+* cliquer sur le bouton Generate Makefile et enregistrer le contenu dans un fichier au nom de votre site avec l'extension .make
+* ce fichier devra si possible être régulièrement mis à jour quand on ajoute des modules.
+
 
 
 
