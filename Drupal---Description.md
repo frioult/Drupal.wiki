@@ -1,23 +1,25 @@
 ## Pros/Cons
 ### Avantages
 
-    * installation simple rudimentaire
-    * code très léger, efficace, quasiment pas de cache à gérer
-    * interface très complète pour gérer une composition sous forme de blocs, qui contiennent du code statique ou dynamique
-    * grande simplicité de conception de contenu personnalisé
-    * système de vues : ce sont des requêtes sur le contenu, avec interface graphique pour leur conception. Ces vues peuvent constituer des pages complètes, ou de simples blocs.
-   * beaucoup de ressources disponibles sur le site : modules (comportements supplémentaires), thèmes
+* installation simple rudimentaire
+* code très léger, efficace, quasiment pas de cache à gérer
+* interface très complète pour gérer une composition sous forme de blocs, qui contiennent du code statique ou dynamique
+* grande simplicité de conception de contenu personnalisé
+* système de vues : ce sont des requêtes sur le contenu, avec interface graphique pour leur conception. Ces vues peuvent constituer des pages complètes, ou de simples blocs.
+* beaucoup de ressources disponibles sur le site : modules (comportements supplémentaires), thèmes
     
-Drupal est un produit déjà ancien qui continue son développement. Sa communauté est très importante, anglophone, structurée et réactive.
+Drupal est un produit déjà ancien qui continue son développement. Sa communauté est très importante, anglophone, structurée et réactive. Il tend de plus en plus vers un environnement applicatif : en plus des nombreuses fonctionnalités de base prévues
 
 ### Inconvénients
 
-    système de template un peu touffu : il faut éditer des fichiers PHP au nom du contenu ou champ à modifier
-    difficulté pour appliquer différents thèmes à différentes parties de l'arborescence
-    philosophie parfois déroutante : le contenu n'est pas a priori stocké dans une arborescence
-    peu de ressources en Français
+*système de template un peu touffu : il faut éditer des fichiers PHP au nom du contenu ou champ à modifier
+* difficulté pour appliquer différents thèmes à différentes parties de l'arborescence
+* philosophie parfois déroutante : le contenu n'est pas a priori stocké dans une arborescence
+* peu de ressources en Français
 
-Vocabulaire
+
+
+### Vocabulaire
 
     contenu : c'est la base de Drupal, il affiche des contenus. Un contenu est naturellement un article (titre, chapeau, contenu, auteur, date) mais peut être tout élément d'un système d'information. Par exemple, pour un club de handball, on aura des joueurs, des dirigeants, des équipes, des matchs, des résultats, etc.
     livre : un livre rassemble des contenus (éventuellement de différents types) selon un point de vue hiérachique. La présentation se fait en affichant un contenu, puis en dessous la liste de ses pages enfant, enfin une navigation pour passer d'une page à sa suivante. Les livres structurent des contenus selon leur thématique.
