@@ -10,14 +10,8 @@ Sur Linux, on installera simplement les packages phpmyadmin et mysqlserver, qui 
 * dans l'onglet Privileges, ajouter un nouvel utilisateur. Le mot de passe ne doit pas être sensible :  il sera stocké en clair dans un fichier de configuration. Il doit impérativement être différent de votre mot de passe de connection au réseau ; sa découverte ne doit pas donner d'information sur vos autres mots de passe). On peut éventuellement générer un mot de passe aléatoire.
 * le répertoire /var/www/ correspond à l'adresse http://127.0.0.1/. Y créer un répertoire à votre nom.
 
+
 ## Génération de Drupal
-
-Drupal peut se télécharger directement sur le site http://drupal.org. Cependant, c'est un peu comme télécharger un noyau linux, sans les programmes de base pour interagir dignement avec le système.
-
-L'archive de Drupal contient quelques fichiers et répertoires :
-
-
-
 * sur le site http://drushmake.me, choisir les modules de Drupal.
 
 
