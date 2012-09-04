@@ -44,7 +44,7 @@ On peut installer Drupal à la main, module par module, mais c'est très fastidi
  * views slideshow
 * ajouter le theme responsive
 * ajoute les librairies jQuery
-* cliquer sur le bouton Generate Makefile et enregistrer le contenu dans un fichier au nom de votre site avec l'extension .make
+* cliquer sur le bouton Generate Makefile et enregistrer le contenu dans un fichier au nom de votre site avec l'extension .build
 * ce fichier devra si possible être régulièrement mis à jour quand on ajoute des modules
 * on peut également conserver et partager un lien vers l'installation, ex. http://drushmake.me/file.php?token=1c26a7e5e486
 
