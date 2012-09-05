@@ -59,6 +59,9 @@ Activer la modification avec la commande avec
 
 * à l'aide du navigateur, se rendre à l'adresse du site et déclencher l'installation, qui consiste à formater la base de données
 
+* ajouter :
+ * masquerade
+
 
 
 
