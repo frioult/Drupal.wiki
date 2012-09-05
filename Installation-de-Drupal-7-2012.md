@@ -59,6 +59,7 @@ On peut installer Drupal à la main, module par module, mais c'est très fastidi
 * ajouter :
  * masquerade
  * references (fournit user/node reference)
+ * pathauto
 
 
 
