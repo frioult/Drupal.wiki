@@ -1,7 +1,7 @@
 Directement après l'installation, cliquer sur le menu _Modules_ et
 * activer book
 * désactiver comment
-* pour les grans, activer PHP filter
+* pour les grands, activer PHP filter
 * activer statistics
 * désactiver toolbar
 
