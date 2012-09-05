@@ -6,3 +6,4 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](drupal.org) à l
 * [Drupal---Architecture](https://github.com/frioult/boita-github/wiki/Drupal---Architecture)
 * [Installation-de-Drupal-7-2012](https://github.com/frioult/boita-github/wiki/Installation-de-Drupal-7-2012) 
 * [Drupal---Premiers-pas](https://github.com/frioult/boita-github/wiki/Drupal---Premiers-pas)
+* [Drupal---Charte-d-article](https://github.com/frioult/boita-github/wiki/Drupal---Charte-d%27article)
