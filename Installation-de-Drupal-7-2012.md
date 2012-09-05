@@ -61,6 +61,7 @@ Activer la modification avec la commande avec
 
 * ajouter :
  * masquerade
+ * references (fournit user/node reference)
 
 
 
