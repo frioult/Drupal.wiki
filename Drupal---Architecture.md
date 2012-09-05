@@ -5,10 +5,21 @@ Drupal a besoin de deux composants principaux :
 
 ## Le coeur de Drupal
 
-
+Drupal fonctionne grossièrement de la façon suivante :
+* suivant les droits de l'utilisateur
+* il vérifie que l'utilisateur a le droit d'accéder à l'adresse demandée
+* il exécute les modules complémentaires, selon les droits
+* il construit la structure de la page et du contenu à afficher
+* les contenu est rendu grâce aux fonctionnalités du thème (_template_)
 
 ## Structure des fichiers
 
-Drupal peut se télécharger directement sur le site http://drupal.org. Cependant, c'est un peu comme télécharger un noyau linux, sans les programmes de base pour interagir dignement avec le système.
+L'archive de Drupal contient quelques fichiers et répertoires, en particulier :
+* le fichier _index.php_, qui traite la requête
+* le dossier _modules_, qui constitue le coeur
+* les thèmes de base : _bartik_ pour le site, _seven_ pour l'administration
 
-L'archive de Drupal contient quelques fichiers et répertoires :
+Il y a également un dossier **sites**, qui contient tous les fichiers locaux :
+* caractéristiques de l'installation : essentiellement les coordonnées de connexion au gestionnaire de bases de données
+* les modules et thèmes spécifiques au site
+* les fichiers déposés par les utilisateurs (photos, documents attachés, etc.)
