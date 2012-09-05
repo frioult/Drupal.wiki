@@ -10,7 +10,6 @@ Pour une version de Drupal, il peut exister plusieurs versions du module. Si on 
 Pour installer, il y a également plusieurs façons de faire :
 
 * sur la page du module, on télécharge (ou wget) le fichier que l'on extrait dans le dossier sites/all/modules
-* à l'aide de l'interface d'administration modules/install, on indique l'URL de l'archive du module (ne fonctionne pas au département d'informatique)
-* toujours avec cette même interface, on transfère le fichier téléchargé en local
-
+* dans un des répertoires du site, utiliser les commandes `drush dl <module>` pour télécharger le module, `drush en <module>` pour l'installer 
+* installer les modules _Bad judgement_ (qui permet de prendre conscience que ce qu'on fait est dangeureux) puis _Module Roulette_, qui permet d'installer modules et thèmes en indiquant l'URL de l'archive du module 
 Quelque soit la méthode, il faudra ensuite activer le(s) module(s) rendus disponibles dans l'interface d'administration.
