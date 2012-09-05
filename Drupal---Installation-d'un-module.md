@@ -5,6 +5,7 @@ Il existe de nombreux modules pour Drupal, selon les versions. Il y a plusieurs 
 
 Pour une version de Drupal, il peut exister plusieurs versions du module. Si on rencontre des difficultés avec la version recommandée, on pourra choisir la version de développement. On se référera aux dates de publication pour estimer la différence entre les versions.
 
+![Versions d'un module](https://rioultf.users.greyc.fr/drupal/sites/default/files/github/module.png)
 (https://rioultf.users.greyc.fr/drupal/sites/default/files/github/module.png)
 
 ## Versions d'un module
