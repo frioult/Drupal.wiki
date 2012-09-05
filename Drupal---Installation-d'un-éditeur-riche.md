@@ -18,6 +18,6 @@ En particulier, un filtre par défaut est associé à chaque type de contenu.
 
 
 ### Attention :
-Les filtres de saisie sont configurables, en particulier ils permettent de convertir les sauts de ligne en HTML (Convert line breaks into HTML (i.e. <br> and <p>)). Il est fortement recommandé de désactiver cette option si on édite le contenu en mode HTML (bouton source de l'éditeur), sinon les sauts de ligne de formattage du texte sont convertis en HTML.
+Les filtres de saisie sont configurables, en particulier ils permettent de convertir les sauts de ligne en HTML (Convert line breaks into HTML)). Il est fortement recommandé de désactiver cette option si on édite le contenu en mode HTML (bouton source de l'éditeur), sinon les sauts de ligne de formattage du texte sont convertis en HTML.
 
 En cas de problème de concordance entre la saisie et l'affichage, il est prudent de contrôler dans la configuration de l'éditeur les options de nettoyage et de modification de la sortie (cleaning and output).
