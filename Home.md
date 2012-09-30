@@ -18,4 +18,4 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](drupal.org) à l
 * Administration
  * [Drupal---Charte-d-article](https://github.com/frioult/boita-github/wiki/Drupal---Charte-d%27article)
 
-* [Création d'un module]
+* [Création d'un module](https://github.com/frioult/boita-github/wiki/Cr%C3%A9ation-d%27un-module)
