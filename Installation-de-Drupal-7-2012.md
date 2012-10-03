@@ -51,7 +51,7 @@ On peut installer Drupal à la main, module par module, mais c'est très fastidi
 * ce fichier devra si possible être régulièrement mis à jour quand on ajoute des modules
 * on peut également conserver et partager un lien vers l'installation, ex. http://drushmake.me/file.php?token=1c26a7e5e486
 
-* dans un terminal, exécuter la commande `drush make <site>.build <site>`. Le coeur de Drupal et les modules, thèmes et librairies sont téléchargés
+* dans un terminal, exécuter la commande `drush make --translations=fr <site>.build <site>`. Le coeur de Drupal et les modules, thèmes et librairies sont téléchargés
 * dans le dossier sites/default
  * créer un répertoire files, destiné à recevoir les fichiers déposés par les utilisateurs
  * copier le fichier default.settings.php en un fichier settings.php
