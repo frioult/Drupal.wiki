@@ -15,5 +15,6 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](drupal.org) à l
  * [Drupal---Installation-d-un-editeur-riche](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-%C3%A9diteur-riche)
  * [Installation-d-un-gestionnaire-de-fichiers](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-gestionnaire-de-fichiers)
 
-* Administration
+* Rédaction du site
+ * [Drupal---Charte-de site]
  * [Drupal---Charte-d-article](https://github.com/frioult/boita-github/wiki/Drupal---Charte-d%27article)
