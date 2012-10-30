@@ -6,4 +6,4 @@ Quelques critères à respecter pour la rédaction d'un site Drupal :
 * le design global est-il homogène (pas de trop grandes zones de vide ou de texte)
 * les flux RSS sont-ils activés ? Que contiennent-ils ?
 * la navigation multiplie-t'elle les points d'accès au contenu ?
-* le site comporte-t'il un formulaire de contact et des mentions légales ? (utiliser par exemple [ce site](http://www.subdelirium.com/generateur-de-mentions-legales/) pour les générer.
+* le site comporte-t'il un formulaire de contact et des mentions légales ? (utiliser par exemple [ce site](http://www.subdelirium.com/generateur-de-mentions-legales/)) pour les générer.
