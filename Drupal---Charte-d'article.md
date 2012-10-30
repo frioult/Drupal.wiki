@@ -8,3 +8,4 @@ Ce document décrit les engagements à prendre lorsque l'on décide de rédiger 
 * menu : l'article requiert-il un accrochage dans un menu ?
 * livre : l'article fait-il partie d'une hiérarchie ?
 * publication : l'article doit-il être envoyé dans les flux ?
+* le contenu principal de la page est-il mis en valeur (cf. above the fold) ? La page n'est-elle pas trop courte ou trop longue ?
