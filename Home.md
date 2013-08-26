@@ -1,5 +1,3 @@
-Bienvenue au wiki boita-github !
-
 Ce wiki rassemble des ressources pour l'utilisation de [Drupal](drupal.org) à l'intention des étudiants du département d'informatique de l'université de Caen Basse-Normandie.
 
 * Introduction à Drupal
