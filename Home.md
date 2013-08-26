@@ -1,4 +1,4 @@
-Ce wiki rassemble des ressources pour l'utilisation de [Drupal](drupal.org) à l'intention des étudiants du département d'informatique de l'université de Caen Basse-Normandie.
+Ce wiki rassemble des ressources pour l'utilisation de [Drupal] (http://www.drupal.org) à l'intention des étudiants du département d'informatique de l'université de Caen Basse-Normandie.
 
 * Introduction à Drupal
  * [Drupal---Description](https://github.com/frioult/boita-github/wiki/Drupal---Description)
