@@ -1,4 +1,4 @@
-`$ carton exec ./admin/InitDb.pl -- --postgres=muscibrainz --createdb --import .../musicbrainz/mbdump.tar --echo
+> $ carton exec ./admin/InitDb.pl -- --postgres=muscibrainz --createdb --import .../musicbrainz/mbdump.tar --echo
 Tue Aug 27 00:58:16 2013 : InitDb.pl starting
 CREATE SCHEMA
 CREATE SCHEMA
@@ -492,4 +492,3 @@ Tue Aug 27 01:56:10 2013 : Optimizing database ...
 VACUUM
 Tue Aug 27 02:01:41 2013 : Initialized and imported data into the database.
 Tue Aug 27 02:01:41 2013 : InitDb.pl succeeded
-`
