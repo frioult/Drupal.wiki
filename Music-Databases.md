@@ -3,7 +3,7 @@ FreeDB Fournit une base libre des CD audio. N'est utile que si l'on souhaite lir
 
 **ne permet pas de faire de recherche libre, sur nom d'artiste par exemple. Il faut fournir l'identifiant du CD !!!**
 
-### muscibrainz
+### [musicbrainz](https://github.com/frioult/boita-github/wiki/MusicBrainz-Queries)
 MusicBrainz est une base de données complète des artistes et de leur participations à une oeuvre discographique. Le dump fourni est en postGres.
 
 MusicBrainz est plus qu'une base de données : c'est également un serveur applicatif complet, préparé pour la mise à jour des données. Il est difficile à installer.
