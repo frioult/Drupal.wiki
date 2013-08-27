@@ -10,4 +10,4 @@ MusicBrainz est plus qu'une base de données : c'est également un serveur appli
 
 Je n'ai pas réussi à installer la machine virtuelle.
 
-Après beaucoup de tentatives, dues certainement à ma méconnaissance de Perl et PostGres, j'ai pu faire marcher l'installation décrite à (https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL.md).
+Après beaucoup de tentatives, dues certainement à ma méconnaissance de Perl et PostGres, j'ai pu faire marcher la [procédure d'installation recommandée](https://github.com/metabrainz/musicbrainz-server/blob/master/INSTALL.md).
