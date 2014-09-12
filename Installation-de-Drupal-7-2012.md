@@ -33,8 +33,6 @@ Composer est un gestionnaire de dépendances PHP). On l'installe ici en local da
 
     composer global require drush/drush:dev-master
 
-
-L'exécutable drush doit être dans le PATH : au besoin, éditer le fichier .bashrc et ajouter la ligne `export PATH=$PATH:<le chemin d'accès au fichier drush>`. Drush a aussi besoin de connaître le nom de l'interpréteur PHP en ligne de commande (PHP Command Line Interpreter, CLI) : `export DRUSH_PHP=/usr/bin/php`. Activer la modification du _.bashrc_ avec la commande `source ~/.bashrc`
 * sur le site http://drushmake.me, choisir les modules de Drupal suivants
  * admin
  * administration menu
@@ -67,7 +65,7 @@ L'exécutable drush doit être dans le PATH : au besoin, éditer le fichier .bas
 * ajoute les librairies jQuery
 * cliquer sur le bouton Generate Makefile et enregistrer le contenu dans un fichier au nom de votre site avec l'extension .build
 * ce fichier devra si possible être régulièrement mis à jour quand on ajoute des modules
-* on peut également conserver et partager un lien vers l'installation, ex. http://drushmake.me/file.php?token=1c26a7e5e486
+* on peut également conserver et partager un lien vers l'installation, ex. http://drushmake.me/file.php?token=f83fd0d57aa0
 
 * dans un terminal, exécuter la commande `drush make --translations=fr <site>.build <site>`. Le coeur de Drupal et les modules, thèmes et librairies sont téléchargés
 * dans le dossier sites/default
@@ -75,13 +73,5 @@ L'exécutable drush doit être dans le PATH : au besoin, éditer le fichier .bas
  * copier le fichier default.settings.php en un fichier settings.php
 
 * à l'aide du navigateur, se rendre à l'adresse du site et déclencher l'installation, qui consiste à formater la base de données
-
-* ajouter :
- * masquerade
- * references (fournit user/node reference)
- * pathauto
-
-
-
 
 
