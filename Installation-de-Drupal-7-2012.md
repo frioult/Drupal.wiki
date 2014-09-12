@@ -1,3 +1,14 @@
+    mkdir -p ~/.composer/vendor/bin
+    cd .composer/vendor/bin
+
+`curl -sS https://getcomposer.org/installer | php`
+`mv composer.phar composer`
+`sed -i '1i export PATH="$HOME/.composer/vendor/bin:$PATH"' $HOME/.bashrc`
+`source $HOME/.bashrc`
+
+
+
+
 ## Pré-requis 
 
 Le serveur doit être équipé de PHP et mySQL, et disposer d'un accès en FTP.
