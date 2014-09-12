@@ -19,9 +19,13 @@ On peut installer Drupal à la main, module par module, mais c'est très fastidi
 ### installer _Drush_ http://drupal.org/project/drush. 
 _Drush_ est l'acronyme de _Drupal shell_, c'est un utilitaire écrit en PHP qui permet de gérer un site Drupal en ligne de commande, mais également d'installer un Drupal à partir d'un fichier de configuration, contenant la liste des modules, thèmes et librairies à télécharger. 
 
-** installer Composer en local :
+* installer Composer en local dans le répertoire ~/.composer/vendor/bin :
+`mkdir -p ~/.composer/vendor/bin
+cd .composer/vendor/bin
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar composer`
 
-`curl -sS https://getcomposer.org/installer | php`
+* 
 
 
 L'exécutable drush doit être dans le PATH : au besoin, éditer le fichier .bashrc et ajouter la ligne `export PATH=$PATH:<le chemin d'accès au fichier drush>`. Drush a aussi besoin de connaître le nom de l'interpréteur PHP en ligne de commande (PHP Command Line Interpreter, CLI) : `export DRUSH_PHP=/usr/bin/php`. Activer la modification du _.bashrc_ avec la commande `source ~/.bashrc`
