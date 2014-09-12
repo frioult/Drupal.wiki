@@ -1,3 +1,5 @@
+* par
+
     mkdir -p ~/.composer/vendor/bin
     cd .composer/vendor/bin
 
