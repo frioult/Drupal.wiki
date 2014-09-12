@@ -1,4 +1,4 @@
-* par
+par
 
 
     mkdir -p ~/.composer/vendor/bin
