@@ -72,6 +72,11 @@ Composer est un gestionnaire de dépendances PHP). On l'installe ici en local da
  * créer un répertoire files, destiné à recevoir les fichiers déposés par les utilisateurs
  * copier le fichier default.settings.php en un fichier settings.php
 
+* sur le www-prod d'info.unicaen, certaines options d'Apache ne peuvent être surchargées dans le .htacess. Il faut donc commenter les lignes suivantes dans le .htaccess fourni par Drupal :
+ * Options -Indexes
+ * ErrorDocument 404 /index.php
+ * DirectoryIndex index.php index.html index.htm
+
 * à l'aide du navigateur, se rendre à l'adresse du site et déclencher l'installation, qui consiste à formater la base de données
 
 
