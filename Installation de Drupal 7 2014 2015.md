@@ -67,14 +67,12 @@ Composer est un gestionnaire de dépendances PHP). On l'installe ici en local da
 * ce fichier devra si possible être régulièrement mis à jour quand on ajoute des modules
 * on peut également conserver et partager un lien vers l'installation, ex. http://drushmake.me/file.php?token=f83fd0d57aa0
 
-* dans un terminal, exécuter la commande `drush make --translations=fr <site>.build <site>`. Le coeur de Drupal et les modules, thèmes et librairies sont téléchargés
+* dans un terminal, exécuter la commande `drush make <site>.build <site>`. Le coeur de Drupal et les modules, thèmes et librairies sont téléchargés
 * dans le dossier sites/default
  * créer un répertoire files, destiné à recevoir les fichiers déposés par les utilisateurs
  * copier le fichier default.settings.php en un fichier settings.php
 
-* sur le www-prod d'info.unicaen, certaines options d'Apache ne peuvent être surchargées dans le .htacess. Il faut donc commenter les lignes suivantes dans le .htaccess fourni par Drupal :
- * Options -Indexes
- * ErrorDocument 404 /index.php
+* sur le www-prod d'info.unicaen, certaines options d'Apache ne peuvent être surchargées dans le .htacess. Il faut donc commenter la ligne suivante dans le .htaccess fourni par Drupal :
  * DirectoryIndex index.php index.html index.htm
 
 * à l'aide du navigateur, se rendre à l'adresse du site et déclencher l'installation, qui consiste à formater la base de données
