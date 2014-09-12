@@ -5,7 +5,7 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](http://www.drupa
  * [Drupal---Architecture](https://github.com/frioult/boita-github/wiki/Drupal---Architecture)
 
 * Installation de Drupal
- * [Installation-de-Drupal-7-2014-2015](https://github.com/frioult/boita-github/wiki/Installation-de-Drupal-7-2012) 
+ * [Installation-de-Drupal-7-2014-2015](https://github.com/frioult/boita-github/wiki/Installation-de-Drupal-7-2014-2015) 
  * [Drupal---Installation-d-un-module](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-module)
 
 * Prise en main de Drupal
