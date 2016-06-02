@@ -9,7 +9,7 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](http://www.drupa
  * [Drupal---Installation-d-un-module](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-module)
 
 * Installation de Drupal 8
- * [Installation-de-Drupal-8-2016]
+ * [Installation-de-Drupal-8-2016](https://github.com/frioult/Drupal/wiki/Installation-de-Drupal-8---2016)
 
 * Prise en main de Drupal
  * [Drupal---Premiers-pas](https://github.com/frioult/boita-github/wiki/Drupal---Premiers-pas)
