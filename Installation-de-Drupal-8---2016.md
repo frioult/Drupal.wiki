@@ -24,6 +24,7 @@ Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela d
 * dans sites/default/, créer un dossier files et le rendre accessible au serveur
 * dans le navigateur, se rendre sur le site et suivre les instructions
 * 127.0.0.1 et pas localhost pour la bd
+* définir le private:// dans le settings.php
 
 ## Différences par rapport à Drupal 7
 * le php filter est maintenant un module
