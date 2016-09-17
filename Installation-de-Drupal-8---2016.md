@@ -28,3 +28,8 @@ Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela d
 
 ## Différences par rapport à Drupal 7
 * le php filter est maintenant un module
+* certains modules ne peuvent être desactivés que par drush :
+    drush pmu -y <module>
+* la fonctionnalité de quickedit peut être très pénible :
+    quickedit && drush pmu -y contextual
+* le quick edit
