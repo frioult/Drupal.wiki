@@ -31,7 +31,7 @@ Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela d
 * certains modules ne peuvent être desactivés que par drush :
 
     drush pmu -y <module>
+
 * la fonctionnalité de quickedit peut être très pénible :
 
     quickedit && drush pmu -y contextual
-* le quick edit
