@@ -1,0 +1,1 @@
+Pour faire une image qui s'ouvre dans une lightbox, on utilise le module colorox.
