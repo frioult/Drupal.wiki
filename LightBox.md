@@ -5,3 +5,4 @@ Le code HTML est le suivant :
         <img alt="Pont de Narni" height="25%" src="/rioultf/boita/sites/default/files/inline-images/rani50.png" 
          width="25%" />
     </a>
+Le principe est donc d'entourer la balise <img> de l'image (évidemment retaillée) d'un <a class="colorbox" href="<monImage>">.
