@@ -12,8 +12,6 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](http://www.drupa
  * [Installation-de-Drupal-8-2016](https://github.com/frioult/Drupal/wiki/Installation-de-Drupal-8---2016)
 
 * Prise en main de Drupal
- * [Drupal---Premiers-pas](https://github.com/frioult/boita-github/wiki/Drupal---Premiers-pas)
- * [Drupal---Installation-d-un-editeur-riche](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-%C3%A9diteur-riche)
  * [Installation-d-un-gestionnaire-de-fichiers](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-gestionnaire-de-fichiers)
  * [Utilisation de LightBox](https://github.com/frioult/Drupal/wiki/LightBox)
 
