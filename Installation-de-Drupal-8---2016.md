@@ -23,7 +23,7 @@ Concrètement je n'ai pas pu l'installer en téléchargeant le `.phar`, j'ai dû
 * le php filter est maintenant un module
 * certains modules ne peuvent être desactivés que par drush :
 
-    drush pmu -y <module>
+    drush pmu -y module
 
 * la fonctionnalité de quickedit peut être très pénible :
 
