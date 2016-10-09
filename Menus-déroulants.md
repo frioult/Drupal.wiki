@@ -18,7 +18,7 @@ On utilise l'extension `superfish` :
     drush en superfish
 
 * dans la région de votre choix, positionnez le bloc "Main navigation" de catégorie Superfish
-* configurez le bloc en choisissant un style et vérifiez que le menu fonctionne.
+* configurez le bloc en choisissant un style et vérifiez que le menu fonctionne. La documentation complète des options est à https://www.drupal.org/node/1125896
 
 
     
