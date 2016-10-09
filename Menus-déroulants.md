@@ -1,6 +1,6 @@
 On utilise l'extension `superfish` :
 
-1. télécharger la librairies https://github.com/mehrpadin/Superfish-for-Drupal/archive/2.x.zip dans le dossier `sites/all/libraries` :
+* télécharger la librairies https://github.com/mehrpadin/Superfish-for-Drupal/archive/2.x.zip dans le dossier `sites/all/libraries` :
 
 >  
     cd ~/web/www-prod/blog/sites
@@ -10,7 +10,15 @@ On utilise l'extension `superfish` :
     unzip 2.x.zip
     rm -f 2.x.zip
     mv Superfish-for-Drupal-2.x/ superfish
- 
-2. 
+
+* installer et activer le module [`superfish`](https://www.drupal.org/project/superfish) :
+
+>    
+    drush dl superfish
+    drush en superfish
+
+* dans la région de votre choix, positionnez le bloc "Main navigation" de catégorie Superfish
+* configurez le bloc en choisissant un style et vérifiez que le menu fonctionne.
+
 
     
