@@ -4,4 +4,10 @@
 
 * installer une page de mentions légales, en utilisant un générateur
 
-* installer un item de menu "contact" (créer un item de menu pointant à l'adresse "contact"
+* installer un item de menu "contact" (créer un item de menu pointant à l'adresse "contact")
+
+* [mettre des photos en valeur avec lightbox](https://github.com/frioult/Drupal/wiki/LightBox)
+
+* vérifier que vos pages respectent [la charte d'article](https://github.com/frioult/boita-github/wiki/Drupal---Charte-d%27article)
+
+* vérifier que le site respecte [la charte de site](https://github.com/frioult/Drupal/wiki/Drupal---Charte-de-site)
