@@ -13,7 +13,7 @@ Concrètement je n'ai pas pu l'installer en téléchargeant le `.phar`, j'ai dû
 ## Installation de Drupal
 
 * télécharger le fichier d'installation, l'extraire et le rendre accessible 
-* copier le fichier sites/default/default_settings.php dans sites/default/default_settings.php
+* copier le fichier sites/default/default_settings.php dans sites/default/settings.php
 * dans sites/default/, créer un dossier files et le rendre accessible au serveur
 * dans le navigateur, se rendre sur le site et suivre les instructions
 * 127.0.0.1 et pas localhost pour la bd
