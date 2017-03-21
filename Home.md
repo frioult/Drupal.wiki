@@ -13,6 +13,7 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](http://www.drupa
 * [Installation-d-un-gestionnaire-de-fichiers](https://github.com/frioult/boita-github/wiki/Drupal---Installation-d%27un-gestionnaire-de-fichiers)
 * [Utilisation de LightBox](https://github.com/frioult/Drupal/wiki/LightBox)
 * [Menus déroulants](https://github.com/frioult/Drupal/wiki/Menus-d%C3%A9roulants)
+* [Modules utiles](https://github.com/frioult/Drupal/wiki/Modules-utiles)
 
 ## Rédaction du site
 * [Drupal---Charte-de-site](https://github.com/frioult/boita-github/wiki/Drupal---Charte-de-site)
