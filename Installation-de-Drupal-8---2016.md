@@ -4,7 +4,8 @@ Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela d
     drush status
 
 ### Pour l'installation de `drush` :
-Pour la version 8, `drush` est définitivement indispensable. 
+Pour la version 8, `drush` est définitivement indispensable. Dans le répertoire du Drupal :
+
     composer require drush/drush
 
 ## Installation de Drupal
