@@ -1,6 +1,7 @@
 ## Installation drush
 
 Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela de se placer dans un sous-répertoire du site et de taper la commande, par exemple
+
     drush status
 
 ### Pour l'installation de `drush` :
