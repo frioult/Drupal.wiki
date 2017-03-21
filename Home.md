@@ -17,4 +17,4 @@ Ce wiki rassemble des ressources pour l'utilisation de [Drupal](http://www.drupa
 ## Rédaction du site
 * [Drupal---Charte-de-site](https://github.com/frioult/boita-github/wiki/Drupal---Charte-de-site)
 * [Drupal---Charte-d-article](https://github.com/frioult/boita-github/wiki/Drupal---Charte-d%27article)
-*[Réalisation d'un site personnel](https://github.com/frioult/Drupal/wiki/R%C3%A9alisation-d'un-site-personnel)
+* [Réalisation d'un site personnel](https://github.com/frioult/Drupal/wiki/R%C3%A9alisation-d'un-site-personnel)
