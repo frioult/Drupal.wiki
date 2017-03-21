@@ -4,11 +4,8 @@ Drush permet d'interagir en ligne de commande avec Drupal. Il suffit pour cela d
     drush status
 
 ### Pour l'installation de `drush` :
-Pour la version 8, `drush` est définitivement indispensable. Se reporter à la documentation pour l'installation.
-
-Concrètement je n'ai pas pu l'installer en téléchargeant le `.phar`, j'ai dû passer par composer.
-À l'exécution, je dois lancer `php /export/home/rioultf/.config/composer/vendor/bin/drush.php` plutôt que le binaire, qui fuche pour cause de droit d'exécution `pcntl_exec()`.
-
+Pour la version 8, `drush` est définitivement indispensable. 
+    composer require drush/drush
 
 ## Installation de Drupal
 
