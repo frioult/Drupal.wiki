@@ -12,6 +12,10 @@ On souhaite maintenant déterminer dans quels films est impliqué un acteur. On 
 
  	Acteurs (field_acteurs) 	Content 	Apparaît dans : film.
 
+Cette vue est peu exploitable en l'état, à moins d'arriver à lui générer un titre correct. Cependant, on peut la transformer en champ, à l'aide du module `viewfield`. Lors du paramétrage de ce champ, on choisit de fixer la vue utilisée et le token qui la paramètre.
+
+De plus, à la différence des code fields, il n'est pas nécessaire d'éditer le contenu pour mettre à jour le champ.
+
 ## Jointures
 
-Les vues permettent de réaliser des jointures, mais il faut pour cela utiliser des relations.
+Les vues permettent de réaliser des jointures, mais il faut pour cela utiliser des relations. En effet, chaque champ est stocké dans sa propre table, selon un modèle en étoile autour du contenu. Pour obtenir des jointures, il faut axer sa vue sur le type d'entité qui est au centre la vue et requérir des relations pour les autres champs.
