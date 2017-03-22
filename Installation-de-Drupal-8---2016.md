@@ -9,6 +9,8 @@ Pour la version 8, `drush` est définitivement indispensable. Dans le répertoir
 
     composer require drush/drush
 
+`drush` est installé dans `vendor/bin`.
+
 ## Installation de Drupal
 
 * télécharger le fichier d'installation, l'extraire et le rendre accessible 
