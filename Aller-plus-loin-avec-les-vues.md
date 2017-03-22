@@ -1,3 +1,5 @@
+Les vues constituent un élément central de la présentation dynamique de contenu dans Drupal. Elles permettent d'aller très loin en terme de paramétrage et de mode de présentation.
+
 ## Valoriser les vues system
 Le système fournit déjà quelques vues, comme celle associée à un terme de taxonomie, qui utilise un filtre contextuel. Il peut être judicieux d'aller regarder comment elles sont construites.
 
